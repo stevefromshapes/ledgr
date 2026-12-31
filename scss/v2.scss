@@ -1,0 +1,8 @@
+// Standalone V2 stylesheet.
+// Loaded AFTER main.css (and alongside enterprise.css where its components
+// are reused), exactly as enterprise.css is on the For Enterprise page.
+// Keeping it separate means main.css is untouched and V1 pages are unaffected.
+
+@import "helpers/variables";
+@import "parts/enterprise";
+@import "parts/v2";

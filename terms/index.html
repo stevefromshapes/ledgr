@@ -21,6 +21,7 @@
 	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
 	<link rel="stylesheet" href="../css/main.css?v=2" type="text/css" media="all" />
+	<link rel="stylesheet" href="../css/v2.css?v=1" type="text/css" media="all" />
 
 	<title>Ledgr - A new era of accountancy</title>
 </head>
@@ -28,17 +29,21 @@
 
 	<header id="site-header">
 		<div class="container">
-			<a href="/"><img src="../images/logo.svg" alt="ledgr logo" /></a>
-			<nav>
+			<a href="../" class="site-logo"><img src="../images/logo.svg" alt="ledgr logo" /></a>
+			<nav id="site-nav">
 				<ul>
-					<li><a href="../for-enterprise">For Enterprise</a></li>
-					<li><a href="../for-accountants">For Accountants</a></li>
-					<li><a href="../for-business">For SMEs</a></li>
+					<li><a href="../who-we-help">Who we help</a></li>
+					<li><a href="../how-we-work">How we work</a></li>
+					<li><a href="../about">About Ledgr</a></li>
 				</ul>
+				<a href="#get-a-demo" class="button modal-link nav-cta"><span>Start a conversation</span></a>
 			</nav>
 			<div class="header-right">
-				<a href="#get-a-demo" class="button modal-link"><span>Get in touch</span></a>
-				<a href="#" class="button button-secondary toggle-nav"><span>Menu</span></a>
+				<a href="#get-a-demo" class="button modal-link"><span>Start a conversation</span></a>
+				<button type="button" class="button button-secondary toggle-nav" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+					<span class="toggle-nav-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+					<span class="screen-reader-text">Menu</span>
+				</button>
 			</div>
 		</div>
 	</header>
@@ -123,9 +128,10 @@
 				<img src="../images/logo.svg" alt="ledgr logo" class="footer-logo" />
 				<nav>
 					<ul>
-						<li><a href="../for-accountants">For Accountants</a></li>
-						<li><a href="../for-business">For SMEs</a></li>
-						<li><a href="../for-enterprise">For Enterprise</a></li>
+						<li><a href="../who-we-help">Who we help</a></li>
+						<li><a href="../how-we-work">How we work</a></li>
+						<li><a href="../about">About Ledgr</a></li>
+						<li><a href="../who-we-help/hire">Hire</a></li>
 						<li><a href="../terms">Terms</a></li>
 						<li><a href="../privacy">Privacy</a></li>
 					</ul>
@@ -173,7 +179,7 @@
 								<h5>Thanks, we've got it!</h5>
 								<p>Thanks for reaching out.<br/>A member of the Ledgr team will be in touch shortly.</p>
 								<div class="buttons">
-									<a href="/" class="button close-modal-window-link"><span>Back to site</span></a>
+									<a href="../" class="button close-modal-window-link"><span>Back to site</span></a>
 								</div>
 							</div>
 				        	<span class="sib-form-message-panel__inner-text" style="position: absolute; left: -9999px;">

@@ -1,8 +1,30 @@
 jQuery(function() {
 	
+	// Mobile nav: a full-screen overlay toggled by a class, rather than a
+	// slide-down panel. The nav itself stays in the markup either way, so
+	// crawlers and assistants read the same links whichever state it is in.
+	function setNav(open) {
+		jQuery('body').toggleClass('nav-open', open);
+		jQuery('.toggle-nav')
+			.attr('aria-expanded', open ? 'true' : 'false')
+			.attr('aria-label', open ? 'Close menu' : 'Menu');
+		jQuery('.toggle-nav .screen-reader-text').text(open ? 'Close menu' : 'Menu');
+	}
+
 	jQuery(document).on('click', '.toggle-nav', function(e) {
 		e.preventDefault();
-		jQuery('#site-header nav').slideToggle();
+		setNav(!jQuery('body').hasClass('nav-open'));
+	});
+
+	// Close on a nav link, and on Escape
+	jQuery(document).on('click', '#site-nav a', function() { setNav(false); });
+	jQuery(document).on('keyup', function(e) {
+		if(e.key === 'Escape' && jQuery('body').hasClass('nav-open')) { setNav(false); }
+	});
+
+	// Never leave the overlay stuck open if the viewport grows past the breakpoint
+	jQuery(window).on('resize', function() {
+		if(window.innerWidth >= 1024 && jQuery('body').hasClass('nav-open')) { setNav(false); }
 	});
 
 	// Animate 
@@ -46,13 +68,18 @@ jQuery(function() {
 	    const elementToolsCta = document.querySelector('.enterprise-tools-parallax');
 	    
 	    if (elementA && elementB) {
-	        // Apply subtle rotation and movement
-	        const rotateA = scrollY * -0.02; // Counter-clockwise rotation
-	        const rotateB = scrollY * 0.03; // Clockwise rotation
-	        const moveB = scrollY * 0.2; // Slight downward movement
-	        
-	        // Apply transforms
-	        elementA.style.transform = `rotate(${rotateA}deg)`;
+	        // Progress through the masthead only, clamped 0 to 1, so the shapes
+	        // drift a little and then stop rather than travelling down the page
+	        const masthead = elementA.closest('.page-block-masthead');
+	        const mastheadHeight = masthead ? masthead.offsetHeight : window.innerHeight;
+	        const progress = Math.max(0, Math.min(1, scrollY / mastheadHeight));
+
+	        const rotateA = progress * -34;
+	        const rotateB = progress * 45;
+	        const moveA = progress * -150;
+	        const moveB = progress * 220;
+
+	        elementA.style.transform = `translateY(${moveA}px) rotate(${rotateA}deg)`;
 	        elementB.style.transform = `translateY(${moveB}px) rotate(${rotateB}deg)`;
 	    }
 
@@ -78,11 +105,16 @@ jQuery(function() {
 	    const elementToolsCta = document.querySelector('.enterprise-tools-parallax');
 	    
 	    if (elementA && elementB) {
-	        const rotateA = scrollY * -0.02;
-	        const rotateB = scrollY * 0.03;
-	        const moveB = scrollY * 0.2;
-	        
-	        elementA.style.transform = `rotate(${rotateA}deg)`;
+	        const masthead = elementA.closest('.page-block-masthead');
+	        const mastheadHeight = masthead ? masthead.offsetHeight : window.innerHeight;
+	        const progress = Math.max(0, Math.min(1, scrollY / mastheadHeight));
+
+	        const rotateA = progress * -34;
+	        const rotateB = progress * 45;
+	        const moveA = progress * -150;
+	        const moveB = progress * 220;
+
+	        elementA.style.transform = `translateY(${moveA}px) rotate(${rotateA}deg)`;
 	        elementB.style.transform = `translateY(${moveB}px) rotate(${rotateB}deg)`;
 	    }
 
@@ -92,7 +124,21 @@ jQuery(function() {
 	        const moveToolsCta = toolsCtaTop * -0.12;
 	        elementToolsCta.style.transform = `translateY(${moveToolsCta}px)`;
 	    }
-	    
+
+	    // Section glow shapes (drawn as :before, so driven through CSS variables).
+	    // Progress runs 0 to 1 as the section crosses the viewport, so each glow
+	    // drifts and rotates through its own section rather than down the page
+	    const glowSections = document.querySelectorAll('.page-block-enterprise-tools-grid, .page-block-enterprise-supporting-team');
+	    glowSections.forEach(function(section) {
+	        const rect = section.getBoundingClientRect();
+	        const travel = window.innerHeight + rect.height;
+	        if (travel <= 0) { return; }
+	        const progress = Math.max(0, Math.min(1, (window.innerHeight - rect.top) / travel));
+	        const centred = (progress - 0.5) * 2;
+	        section.style.setProperty('--glow-shift', `${centred * -130}px`);
+	        section.style.setProperty('--glow-rotate', `${centred * 28}deg`);
+	    });
+
 	    ticking = false;
 	}
 

@@ -21,138 +21,289 @@
 	<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
 	<link rel="stylesheet" href="./css/main.css?v=2" type="text/css" media="all" />
+	<link rel="stylesheet" href="./css/v2.css?v=1" type="text/css" media="all" />
 
-	<title>Ledgr - A new era of accountancy</title>
+	<title>Ledgr: agentic finance operating models</title>
+	<meta name="description" content="We redesign how finance actually runs, then build the agentic layer that holds it in place around your existing ERP." />
 </head>
-<body>
+<body class="page-v2 page-home">
 
 	<header id="site-header">
 		<div class="container">
-			<a href="/"><img src="./images/logo.svg" alt="ledgr logo" /></a>
-			<nav>
+			<a href="./" class="site-logo"><img src="./images/logo.svg" alt="ledgr logo" /></a>
+			<nav id="site-nav">
 				<ul>
-					<li><a href="./for-enterprise">For Enterprise</a></li>
-					<li><a href="./for-accountants">For Accountants</a></li>
-					<li><a href="./for-business">For SMEs</a></li>
+					<li><a href="./who-we-help">Who we help</a></li>
+					<li><a href="./how-we-work">How we work</a></li>
+					<li><a href="./about">About Ledgr</a></li>
 				</ul>
+				<a href="#get-a-demo" class="button modal-link nav-cta"><span>Start a conversation</span></a>
 			</nav>
 			<div class="header-right">
-				<a href="#get-a-demo" class="button modal-link"><span>Get in touch</span></a>
-				<a href="#" class="button button-secondary toggle-nav"><span>Menu</span></a>
+				<a href="#get-a-demo" class="button modal-link"><span>Start a conversation</span></a>
+				<button type="button" class="button button-secondary toggle-nav" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+					<span class="toggle-nav-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+					<span class="screen-reader-text">Menu</span>
+				</button>
 			</div>
 		</div>
 	</header>
 
 	<div id="primary">
 
+		<!-- 1. HERO -->
 		<section class="page-block page-block-masthead">
 			<span class="masthead-parallax-a"></span>
 			<span class="masthead-parallax-b"></span>
 			<div class="container">
 				<article class="animate" data-animate="fadeInUp">
-					<h1>A new era of accountancy</h1>
-					<h2>This isn't just automation. <br/>It's intelligence that works with you.</h2>
-					<p>Why wait to understand your numbers. <br/>No more looking backward to balance the books. <br/>Ledgr ai powers your bookkeeping with intelligent agents that interpret, ask when they're unsure and act.</p>
+					<h1>Exceptions-only finance, without replacing your ERP</h1>
+					<h2>Agents read, interpret and post. Your team handles the rest.</h2>
+					<p>We redesign how finance runs, then run it with you.</p>
 				</article>
 				<div class="buttons">
-					<a href="#get-a-demo" class="button modal-link animate animated-delay-600" data-animate="fadeInUp"><span>Get in touch</span></a>
+					<a href="#get-a-demo" class="button modal-link animate animated-delay-600" data-animate="fadeInUp"><span>Start a conversation</span></a>
+					<a href="./how-we-work" class="button button-secondary animate animated-delay-800" data-animate="fadeInUp"><span>See how we work</span></a>
 				</div>
 			</div>
 		</section>
 
-		<section class="page-block page-block-video">
+		<!-- 2. THE PROBLEM -->
+		<section class="page-block page-block-image-and-content page-block-v2">
 			<div class="container">
-				<div class="video-holder">
-					<img src="./images/video-demo-placholder.png" alt="Screenshot of ledgr dashboard" class="animate" data-animate="fadeInUp" />
+				<div class="image-and-content">
+					<article>
+						<h2 class="animate" data-animate="fadeInUp">Automating a broken process <span>breaks it faster</span></h2>
+						<p class="animate animated-delay-100" data-animate="fadeInUp">Most finance automation copies what a person did by hand. Automate that shape and you automate the limitation.</p>
+						<p class="animate animated-delay-200" data-animate="fadeInUp">We start by asking what the process would look like if you designed it today.</p>
+					</article>
+					<figure class="image-holder animate animated-delay-200" data-animate="fadeInUp">
+						<div class="cross-list-card">
+							<p class="cross-list-label">What usually happens</p>
+							<div class="cross-list-rows">
+								<div class="cross-row">
+									<span class="cross-row-mark">&times;</span>
+									<span>A bot repeats the steps a person was doing</span>
+								</div>
+								<div class="cross-row">
+									<span class="cross-row-mark">&times;</span>
+									<span>Exceptions still land in an inbox</span>
+								</div>
+								<div class="cross-row">
+									<span class="cross-row-mark">&times;</span>
+									<span>Controls get bolted on after the build</span>
+								</div>
+								<div class="cross-row">
+									<span class="cross-row-mark">&times;</span>
+									<span>Month end is the same length</span>
+								</div>
+							</div>
+							<p class="cross-list-footer">The limitation was in the design, not the effort.</p>
+						</div>
+					</figure>
 				</div>
 			</div>
 		</section>
 
+		<!-- 3. THE APPROACH -->
 		<section class="page-block page-block-how-it-works">
 			<div class="container">
-				<h2 class="animate" data-animate="fadeInUp">How Intelligence Transforms Work</h2>
+				<h2 class="animate" data-animate="fadeInUp">Three principles behind every engagement</h2>
 				<div class="how-it-works">
 					<div class="how-it-works-card animate animated-delay-200" data-animate="fadeInUp">
 						<span class="how-it-works-card-number">1</span>
-						<h3>Digest your Information</h3>
-						<p>Forward emails, upload files or integrate. Ledgr takes transactions of all kinds with no manual entry and no formatting rules.</p>
+						<h3>Rethink, don't automate</h3>
+						<p>We redesign the process before touching the technology. Sometimes a step should simply stop existing.</p>
 					</div>
 					<div class="how-it-works-card animate animated-delay-400" data-animate="fadeInUp">
 						<span class="how-it-works-card-number">2</span>
-						<h3>AI Reads & Understands</h3>
-						<p>Our agents read, interpret and apply accounting logic. They even understand context and ask questions when they need your input.</p>
+						<h3>Design the operating model</h3>
+						<p>Process, controls, roles and technology move together, designed with your team and around your existing ERP.</p>
 					</div>
 					<div class="how-it-works-card animate animated-delay-600" data-animate="fadeInUp">
 						<span class="how-it-works-card-number">3</span>
-						<h3>Accounting Auto-Post</h3>
-						<p>Ledgr can generate and post everything. From invoices to journals and adjustments, directly to your accounting system.</p>
+						<h3>AI for judgement, code for certainty</h3>
+						<p>Agents decide. Deterministic code executes and posts. Flexible, and still auditable.</p>
 					</div>
-				</div>
-				<div class="buttons animate" data-animate="fadeInUp">
-					<a href="#get-a-demo" class="button modal-link"><span>Get in touch</span></a>
 				</div>
 			</div>
 		</section>
 
-		<section class="page-block page-block-built-for">
+		<!-- 4. WHAT ACTUALLY CHANGES -->
+		<section class="page-block page-block-image-and-content page-block-v2">
 			<div class="container">
-				<h2 class="animate" data-animate="fadeInUp">Built for the Future of Finance</h2>
-				<div class="built-for">
-					<div class="built-for-card built-for-card-two-thirds animate animated-delay-200" data-animate="fadeInUp">
-						<span class="built-for-card-icon">🧠</span>
-						<h3>Intelligence On Tap</h3>
-						<p>Ledgr’s specialist agents handle every step — from understanding documents and applying VAT to generating journals and posting the entries. Smart, coordinated, and always working in the background</p>
-					</div>
-					<div class="built-for-card built-for-card-third animate animated-delay-400" data-animate="fadeInUp">
-						<span class="built-for-card-icon">⚡</span>
-						<h3>Real-Time Processing</h3>
-						<p>Transactions are interpreted, coded and posted within minutes, not hours or days.</p>
-					</div>
-					<div class="built-for-card built-for-card-third animate animated-delay-600" data-animate="fadeInUp">
-						<span class="built-for-card-icon">🔒</span>
-						<h3>Secure By Design</h3>
-						<p>Enterprise-grade encryption, audit trails and secure infrastructure. Ledgr is built for trust.</p>
-					</div>
-					<div class="built-for-card built-for-card-two-thirds animate animated-delay-800" data-animate="fadeInUp">
-						<span class="built-for-card-icon">🕹️</span>
-						<h3>Stay In Control</h3>
-						<p>Review, approve or override entries before or after they're posted. Ledgr handles the work but you make the calls. </p>
-					</div>
-					<div class="built-for-card built-for-card-half animate animated-delay-1000" data-animate="fadeInUp">
-						<span class="built-for-card-icon">🎯</span>
-						<h3>Designed to Add Value</h3>
-						<p>Ledgr reduces effort, increases accuracy and scales your capacity so you can grow and deliver more without adding overhead.</p>
-					</div>
-					<div class="built-for-card built-for-card-half animate animated-delay-1200" data-animate="fadeInUp">
-						<span class="built-for-card-icon">🚀</span>
-						<h3>Scale Effortlessly</h3>
-						<p>Handle 10 or 10,000. Ledgr scales with your workload so you don't have to add complexity or headcount.</p>
+				<div class="image-and-content image-on-right">
+					<article>
+						<h2 class="animate" data-animate="fadeInUp">The same team, <span>better work</span></h2>
+						<p class="animate animated-delay-100" data-animate="fadeInUp">This is not about removing your team. It's different work. The jobs on the left are the ones they would drop tomorrow.</p>
+					</article>
+					<figure class="image-holder animate animated-delay-300" data-animate="fadeInUp">
+						<div class="role-transformation-card">
+							<p class="role-transformation-label">What changes</p>
+							<div class="role-transformation-rows">
+								<div class="role-row">
+									<span class="role-from">Manual AP processing</span>
+									<span class="role-arrow">&rarr;</span>
+									<span class="role-to">Exceptions oversight</span>
+								</div>
+								<div class="role-row">
+									<span class="role-from">Balance sheet reconciliations</span>
+									<span class="role-arrow">&rarr;</span>
+									<span class="role-to">Automated matching</span>
+								</div>
+								<div class="role-row">
+									<span class="role-from">Month-end adjustments</span>
+									<span class="role-arrow">&rarr;</span>
+									<span class="role-to">Correct first time</span>
+								</div>
+								<div class="role-row">
+									<span class="role-from">Finance query handling</span>
+									<span class="role-arrow">&rarr;</span>
+									<span class="role-to">AI-first triage</span>
+								</div>
+								<div class="role-row">
+									<span class="role-from">Chasing missing documents</span>
+									<span class="role-arrow">&rarr;</span>
+									<span class="role-to">Automated follow-up</span>
+								</div>
+							</div>
+						</div>
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<!-- 5. WHERE LEDGR SITS -->
+		<section class="page-block page-block-image-and-content page-block-v2 page-block-enterprise-supporting-team">
+			<div class="container">
+				<div class="image-and-content">
+					<article>
+						<h2 class="animate" data-animate="fadeInUp">A layer above <span>your ERP</span></h2>
+						<p class="animate animated-delay-100" data-animate="fadeInUp">Your ERP stays the system of record. Ledgr becomes the system of work.</p>
+						<p class="animate animated-delay-200" data-animate="fadeInUp">Every action logged, every rule explicit, anything outside tolerance sent to a person.</p>
+						<div class="buttons animate animated-delay-300" data-animate="fadeInUp">
+							<a href="./about" class="button button-secondary"><span>More about the platform</span></a>
+						</div>
+					</article>
+					<figure class="image-holder animate animated-delay-300" data-animate="fadeInUp">
+						<div class="platform-flow">
+							<p class="platform-flow-label">Where Ledgr sits</p>
+							<div class="platform-flow-stack">
+								<div class="platform-node">
+									<div class="platform-node-title">Your documents</div>
+									<div class="platform-node-sub">Email, upload, integration</div>
+								</div>
+								<div class="platform-flow-arrow">&darr;</div>
+								<div class="platform-layer">
+									<span class="platform-layer-tag">Ledgr</span>
+									<div class="platform-node">
+										<div class="platform-node-title">Agents</div>
+										<div class="platform-node-sub">Read, interpret, decide</div>
+									</div>
+									<div class="platform-node">
+										<div class="platform-node-title">Execution</div>
+										<div class="platform-node-sub">Rules applied, entries posted</div>
+									</div>
+								</div>
+								<div class="platform-flow-arrow">&darr;</div>
+								<div class="platform-node">
+									<div class="platform-node-title">Your ERP</div>
+									<div class="platform-node-sub">Stays the system of record</div>
+								</div>
+							</div>
+						</div>
+					</figure>
+				</div>
+			</div>
+		</section>
+
+		<!-- 6. WHO WE HELP -->
+		<section class="page-block page-block-v2">
+			<div class="container">
+				<div class="section-intro animate" data-animate="fadeInUp">
+					<h2>High volume finance, <span>real ERP stacks</span></h2>
+					<p>We go deep in a few sectors at a time rather than claiming all of them.</p>
+				</div>
+				<div class="sector-pills animate animated-delay-200" data-animate="fadeInUp">
+					<a href="./who-we-help/hire" class="sector-pill sector-pill-featured">
+						<span class="sector-pill-tag">Live sector</span>
+						<span class="sector-pill-label"><strong>Hire Sector.</strong> Equipment and plant hire.</span>
+						<span class="sector-pill-arrow">&rarr;</span>
+					</a>
+				</div>
+				<div class="sector-pills sector-pills-secondary animate animated-delay-300" data-animate="fadeInUp">
+					<span class="sector-pill">Waste</span>
+					<span class="sector-pill">Insurance</span>
+					<span class="sector-pill">Construction</span>
+					<span class="sector-pill">Accountancy</span>
+					<span class="sector-pill">Legal</span>
+				</div>
+				<div class="spacer"></div>
+				<div class="proof-block animate animated-delay-400" data-animate="fadeInUp">
+					<div class="proof-block-logo proof-block-logo-image"><img src="./images/clients/hss-proservice.png" alt="HSS ProService Marketplace" /></div>
+					<div class="proof-block-text">
+						<p class="proof-block-label">Currently working with</p>
+						<p>Agentic finance automation across their transaction processing.</p>
+						<a href="./who-we-help/hire" class="proof-block-link">How we work in hire &rarr;</a>
 					</div>
 				</div>
 			</div>
 		</section>
 
-		<section class="page-block page-block-works-with">
+		<!-- 7. THREE WAYS TO WORK WITH US -->
+		<section class="page-block page-block-v2 page-block-enterprise-tools-grid">
+			<div class="container">
+				<div class="section-intro animate" data-animate="fadeInUp">
+					<h2>Three ways to <span>work with us</span></h2>
+				</div>
+				<div class="route-cards route-cards-teaser">
+					<div class="route-card animate animated-delay-100" data-animate="fadeInUp">
+						<h3>Full partnership</h3>
+						<p class="route-card-oneliner">We own the outcome with you.</p>
+						<p>We redesign the operating model and run the change end to end, including training and ongoing support.</p>
+					</div>
+					<div class="route-card animate animated-delay-300" data-animate="fadeInUp">
+						<h3>Technology and delivery</h3>
+						<p class="route-card-oneliner">You run it. We bring the capability.</p>
+						<p>Platform, workflow build and delivery resource, inside your programme.</p>
+					</div>
+					<div class="route-card animate animated-delay-500" data-animate="fadeInUp">
+						<h3>Platform only</h3>
+						<p class="route-card-oneliner">The automation layer, self serve.</p>
+						<p>For smaller teams who already know what they want automated.</p>
+					</div>
+				</div>
+				<div class="buttons animate animated-delay-600" data-animate="fadeInUp" style="display: flex; justify-content: center; padding: 48px 0 0 0;">
+					<a href="./how-we-work" class="button button-secondary"><span>How we work</span></a>
+				</div>
+			</div>
+		</section>
+
+		<!-- 8. WORKS WITH WHAT YOU ALREADY RUN -->
+		<section class="page-block page-block-works-with page-block-enterprise-tools-with">
+			<span class="enterprise-tools-parallax"></span>
 			<div class="container">
 				<div class="works-with-heading animate" data-animate="fadeInUp">
-					<h2>Built To Work With Your Existing Tools</h2>
+					<h2>Built to work with your existing tools</h2>
 				</div>
 				<div class="works-with">
-					<img src="./images/works-with-logos/xero.png" alt="Xero" class="animate animated-delay-200" data-animate="fadeInUp" />
-					<img src="./images/works-with-logos/qb.png" alt="QuickBooks" class="animate animated-delay-400" data-animate="fadeInUp" />
-					<img src="./images/works-with-logos/iris.png" alt="Iris" class="animate animated-delay-600" data-animate="fadeInUp" />
-					<img src="./images/works-with-logos/api.png" alt="api" class="animate animated-delay-800" data-animate="fadeInUp" />
-					<img src="./images/works-with-logos/excel.png" alt="Excel" class="animate animated-delay-1000" data-animate="fadeInUp" />
+					<img src="./images/works-with-logos/coupa.png?v=2" alt="Coupa" class="animate animated-delay-100" data-animate="fadeInUp" />
+					<img src="./images/works-with-logos/dynamics365.png?v=2" alt="Microsoft Dynamics 365" class="animate animated-delay-300" data-animate="fadeInUp" />
+					<img src="./images/works-with-logos/sap.png" alt="SAP" class="animate animated-delay-500" data-animate="fadeInUp" />
+					<img src="./images/works-with-logos/netsuite.png?v=2" alt="NetSuite" class="animate animated-delay-700" data-animate="fadeInUp" />
+					<img src="./images/works-with-logos/api.png" alt="api" class="animate animated-delay-900" data-animate="fadeInUp" />
+					<img src="./images/works-with-logos/excel.png" alt="Excel" class="animate animated-delay-1100" data-animate="fadeInUp" />
 				</div>
 			</div>
 		</section>
 
-		<section class="page-block page-block-shape-the-future">
+		<!-- 9. CLOSING CTA -->
+		<section class="page-block page-block-call-to-action">
 			<div class="container">
-				<h2 class="animate" data-animate="fadeInUp">Shape the Future</h2>
-				<p class="animate animated-delay-200" data-animate="fadeInUp">Join forward-thinking accountants and business owners who are defining what comes next. Early access means early advantage.</p>
-				<div class="buttons animate animated-delay-400" data-animate="fadeInUp">
-					<a href="#get-a-demo" class="button modal-link"><span>Get in touch</span></a>
+				<div class="call-to-action enterprise-cta animate" data-animate="fadeInUp">
+					<h2>Improve your <span>finance workflows</span>.</h2>
+					<p class="enterprise-cta-subtext">Tell us where the manual effort sits. We will tell you honestly whether there is something worth doing.</p>
+					<a href="#get-a-demo" class="button modal-link"><span>Start a conversation</span></a>
 				</div>
 			</div>
 		</section>
@@ -162,9 +313,10 @@
 				<img src="./images/logo.svg" alt="ledgr logo" class="footer-logo" />
 				<nav>
 					<ul>
-						<li><a href="./for-accountants">For Accountants</a></li>
-						<li><a href="./for-business">For SMEs</a></li>
-						<li><a href="./for-enterprise">For Enterprise</a></li>
+						<li><a href="./who-we-help">Who we help</a></li>
+						<li><a href="./how-we-work">How we work</a></li>
+						<li><a href="./about">About Ledgr</a></li>
+						<li><a href="./who-we-help/hire">Hire</a></li>
 						<li><a href="./terms">Terms</a></li>
 						<li><a href="./privacy">Privacy</a></li>
 					</ul>
@@ -183,47 +335,33 @@
 
 			<div class="modal-form">
 				<div class="modal-form-heading">
-					<h5>Get in touch with Ledgr</h5>
-					<p>Contact us for more information or to book a meeting or start a conversation with the team.</p>
+					<h5>Start a conversation</h5>
+					<p>Tell us a little about how your finance function runs today and we will come back to you. No demo, no deck, unless you ask for one.</p>
 				</div>
 
 				<div class="sib-form">
 				    <div id="sib-form-container" class="sib-form-container">
-				        <div
-				            id="error-message"
-				            class="sib-form-message-panel"
-				        >
+				        <div id="error-message" class="sib-form-message-panel">
 				            <div class="sib-form-message-panel__text sib-form-message-panel__text--center">
 				                <svg viewBox="0 0 512 512" class="sib-icon sib-notification__icon">
-				                    <path
-				                        d="M256 40c118.621 0 216 96.075 216 216 0 119.291-96.61 216-216 216-119.244 0-216-96.562-216-216 0-119.203 96.602-216 216-216m0-32C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm-11.49 120h22.979c6.823 0 12.274 5.682 11.99 12.5l-7 168c-.268 6.428-5.556 11.5-11.99 11.5h-8.979c-6.433 0-11.722-5.073-11.99-11.5l-7-168c-.283-6.818 5.167-12.5 11.99-12.5zM256 340c-15.464 0-28 12.536-28 28s12.536 28 28 28 28-12.536 28-28-12.536-28-28-28z"
-				                    />
+				                    <path d="M256 40c118.621 0 216 96.075 216 216 0 119.291-96.61 216-216 216-119.244 0-216-96.562-216-216 0-119.203 96.602-216 216-216m0-32C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm-11.49 120h22.979c6.823 0 12.274 5.682 11.99 12.5l-7 168c-.268 6.428-5.556 11.5-11.99 11.5h-8.979c-6.433 0-11.722-5.073-11.99-11.5l-7-168c-.283-6.818 5.167-12.5 11.99-12.5zM256 340c-15.464 0-28 12.536-28 28s12.536 28 28 28 28-12.536 28-28-12.536-28-28-28z" />
 				                </svg>
-				                <span class="sib-form-message-panel__inner-text"> Your data could not be saved. Please try again. </span>
+				                <span class="sib-form-message-panel__inner-text"> Something went wrong and your message did not send. Try again, or email us directly. </span>
 				            </div>
 				        </div>
 				        <div></div>
-				        <div
-				            id="success-message"
-				            class="sib-form-message-panel"
-				            
-				        >
+				        <div id="success-message" class="sib-form-message-panel">
 				        	<div class="modal-form-success">
-								<h5>Thanks, we've got it!</h5>
-								<p>Thanks for reaching out.<br/>A member of the Ledgr team will be in touch shortly.</p>
+								<h5>Thanks, we have got it</h5>
+								<p>A member of the Ledgr team will be in touch shortly,<br/>usually within one working day.</p>
 								<div class="buttons">
-									<a href="/" class="button close-modal-window-link"><span>Back to site</span></a>
+									<a href="./" class="button close-modal-window-link"><span>Back to site</span></a>
 								</div>
 							</div>
-				        	<span class="sib-form-message-panel__inner-text" style="position: absolute; left: -9999px;">
-				        	</span>
+				        	<span class="sib-form-message-panel__inner-text" style="position: absolute; left: -9999px;"></span>
 				        </div>
 				        <div></div>
-				        <div
-				            id="sib-container"
-				            class="sib-container--large sib-container--vertical"
-				            
-				        >
+				        <div id="sib-container" class="sib-container--large sib-container--vertical">
 				            <form
 				                id="sib-form"
 				                method="POST"
@@ -234,19 +372,10 @@
 				                    <div class="modal-form-field sib-input sib-form-block">
 				                        <div class="form__entry entry_block">
 				                            <div class="form__label-row">
-				                                <label
-				                                    class="entry__label"
-				                                    for="FIRSTNAME"
-				                                    data-required="*"
-				                                >
-				                                    First name
-				                                </label>
+				                                <label class="entry__label" for="FIRSTNAME" data-required="*">First name</label>
 				                                <div class="entry__field"><input class="input" maxlength="200" type="text" id="FIRSTNAME" name="FIRSTNAME" autocomplete="off" placeholder="" data-required="true" required /></div>
 				                            </div>
-				                            <label
-				                                class="entry__error entry__error--primary"
-				                            >
-				                            </label>
+				                            <label class="entry__error entry__error--primary"></label>
 				                        </div>
 				                    </div>
 				                </div>
@@ -254,19 +383,10 @@
 				                    <div class="modal-form-field sib-input sib-form-block">
 				                        <div class="form__entry entry_block">
 				                            <div class="form__label-row">
-				                                <label
-				                                    class="entry__label"
-				                                    for="LASTNAME"
-				                                    data-required="*"
-				                                >
-				                                    Last name
-				                                </label>
+				                                <label class="entry__label" for="LASTNAME" data-required="*">Last name</label>
 				                                <div class="entry__field"><input class="input" maxlength="200" type="text" id="LASTNAME" name="LASTNAME" autocomplete="off" placeholder="" data-required="true" required /></div>
 				                            </div>
-				                            <label
-				                                class="entry__error entry__error--primary"
-				                            >
-				                            </label>
+				                            <label class="entry__error entry__error--primary"></label>
 				                        </div>
 				                    </div>
 				                </div>
@@ -274,19 +394,10 @@
 				                    <div class="modal-form-field sib-input sib-form-block">
 				                        <div class="form__entry entry_block">
 				                            <div class="form__label-row">
-				                                <label
-				                                    class="entry__label"
-				                                    for="COMPANY"
-				                                    data-required="*"
-				                                >
-				                                    Company
-				                                </label>
+				                                <label class="entry__label" for="COMPANY" data-required="*">Company</label>
 				                                <div class="entry__field"><input class="input" maxlength="200" type="text" id="COMPANY" name="COMPANY" autocomplete="off" placeholder="" data-required="true" required /></div>
 				                            </div>
-				                            <label
-				                                class="entry__error entry__error--primary"
-				                            >
-				                            </label>
+				                            <label class="entry__error entry__error--primary"></label>
 				                        </div>
 				                    </div>
 				                </div>
@@ -294,31 +405,51 @@
 				                    <div class="modal-form-field sib-input sib-form-block">
 				                        <div class="form__entry entry_block">
 				                            <div class="form__label-row">
-				                                <label class="entry__label" for="EMAIL" data-required="*">
-				                                    Email
-				                                </label>
+				                                <label class="entry__label" for="EMAIL" data-required="*">Email</label>
 				                                <div class="entry__field"><input class="input" type="text" id="EMAIL" name="EMAIL" autocomplete="off" placeholder="" data-required="true" required /></div>
 				                            </div>
-				                            <label
-				                                class="entry__error entry__error--primary"
-				                            >
-				                            </label>
+				                            <label class="entry__error entry__error--primary"></label>
+				                        </div>
+				                    </div>
+				                </div>
+				                <div>
+				                    <div class="modal-form-field sib-select sib-form-block">
+				                        <div class="form__entry entry_block">
+				                            <div class="form__label-row">
+				                                <label class="entry__label" for="ROLE">Your role</label>
+				                                <div class="entry__field">
+				                                    <select class="input" id="ROLE" name="ROLE">
+				                                        <option value=""></option>
+				                                        <option value="cfo">CFO or Finance Director</option>
+				                                        <option value="controller">Financial Controller or Head of AP</option>
+				                                        <option value="cto">CTO or IT</option>
+				                                        <option value="transformation">Transformation or Change</option>
+				                                        <option value="other">Other</option>
+				                                    </select>
+				                                </div>
+				                            </div>
+				                            <label class="entry__error entry__error--primary"></label>
+				                        </div>
+				                    </div>
+				                </div>
+				                <div>
+				                    <div class="modal-form-field sib-input sib-form-block">
+				                        <div class="form__entry entry_block">
+				                            <div class="form__label-row">
+				                                <label class="entry__label" for="CHANGE">What would you most like to change?</label>
+				                                <div class="entry__field"><input class="input" maxlength="200" type="text" id="CHANGE" name="CHANGE" autocomplete="off" placeholder="" /></div>
+				                            </div>
+				                            <label class="entry__error entry__error--primary"></label>
 				                        </div>
 				                    </div>
 				                </div>
 				                <div>
 				                    <div class="sib-form-block">
-				                        <button
-				                            class="sib-form-block__button sib-form-block__button-with-loader button"
-				                            form="sib-form"
-				                            type="submit"
-				                        >
+				                        <button class="sib-form-block__button sib-form-block__button-with-loader button" form="sib-form" type="submit">
 				                            <svg class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon" viewBox="0 0 512 512">
-				                                <path
-				                                    d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z"
-				                                />
+				                                <path d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z" />
 				                            </svg>
-				                            Submit
+				                            Send
 				                        </button>
 				                    </div>
 				                </div>
@@ -327,12 +458,6 @@
 				        </div>
 				    </div>
 				</div>
-
-
-
-
-
-			
 
 		</div>
 	</div>
@@ -348,7 +473,6 @@
     var AUTOHIDE = Boolean(0);
 </script>
 <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
-
 
 	<script type="text/javascript" src="./js/jquery.js"></script>
 	<script type="text/javascript" src="./js/script.js?v=1"></script>
